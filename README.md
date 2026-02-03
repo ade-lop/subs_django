@@ -13,7 +13,7 @@
   - REFUNDED
 - Админка Django для управления планами/подписками
 - OpenAPI/Swagger документация
-- Kafka + Zookeeper в docker-compose как инфраструктурная заготовка (producer/worker пока не реализованы)
+- Kafka + Zookeeper в docker-compose как заготовка (producer/worker пока не реализованы)
 
 ---
 
