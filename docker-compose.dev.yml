@@ -1,0 +1,6 @@
+services:
+  web:
+    volumes:
+      - .:/app
+    entrypoint: ["sh", "/app/scripts/entrypoint.sh"]
+    command: ["python", "manage.py", "runserver", "0.0.0.0:8000"]
