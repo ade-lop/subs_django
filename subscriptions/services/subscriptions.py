@@ -34,7 +34,7 @@ class SubscriptionService:
             status=Subscription.Status.PENDING_PAYMENT,
         )
 
-        # TODO: Kafka producer (делают другие)
+        # TODO: Kafka producer
         # publish "subscription.created"
 
         return CreateSubscriptionResult(subscription=sub)
